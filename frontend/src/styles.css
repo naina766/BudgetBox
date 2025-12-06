@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-slate-50 text-slate-900 font-sans; }
+.container { @apply max-w-5xl mx-auto px-4; }
+.card { @apply bg-white p-6 rounded-lg shadow-md; }
+.btn { @apply inline-flex items-center px-4 py-2 rounded-md bg-emerald-500 text-white hover:bg-emerald-600; }
